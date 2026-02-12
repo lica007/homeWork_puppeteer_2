@@ -1,0 +1,22 @@
+{
+  "name": "homework_puppeteer_2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Anastasia Borodina",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "jest": "jest",
+    "test": "jest --runInBand",
+    "test1": "jest --watchAll --detectOpenHandles",
+    "cucumber": "cucumber-js"
+  },
+  "dependencies": {
+    "chai": "^6.2.2",
+    "cucumber": "^6.0.7",
+    "jest": "^30.2.0",
+    "jest-puppeteer": "^11.0.0",
+    "puppeteer": "^24.37.1"
+  }
+}
